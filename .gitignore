@@ -1,0 +1,17 @@
+# IDE / Tools
+.claude/
+.idea/
+
+# Backend
+backend/todo.db
+backend/*.db
+backend/tmp/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
